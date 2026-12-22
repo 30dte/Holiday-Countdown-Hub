@@ -3,7 +3,7 @@ const hoursHalloweenObject = document.getElementById('hoursHalloween');
 const minutesHalloweenObject = document.getElementById('minutesHalloween');
 const secondsHalloweenObject = document.getElementById('secondsHalloween');
 
-const halloweenDay = "31 Oct 2027";
+const halloweenDay = "31 Oct 2024";
 
 function halloweenCountdown() {
 	const newHalloweenDate = new Date(halloweenDay);
