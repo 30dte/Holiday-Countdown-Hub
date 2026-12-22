@@ -37,16 +37,18 @@ body.halloween {
     text-transform: uppercase;
     letter-spacing: 0.1em;
 }
+
 .timer-block {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;                 /* keep all four items on one row */
     justify-content: center;
-    padding: 1.5rem 2rem;
+    padding: 1rem clamp(0.75rem, 3vw, 2rem);
     background: rgba(255, 255, 255, 0.1);
     border: 1px solid rgba(255, 255, 255, 0.25);
     border-radius: 20px;
     backdrop-filter: blur(6px);
 }
+
 
 body.halloween::after {
     content: "🎃  🦇  🕸️";
@@ -103,13 +105,11 @@ h1
 	}
 
 
-.big-text	
-	{
-		font-weight: bold;
-		font-size: 6rem;
-		line-height: 1;
-		margin: 0 2rem;
-	}
+.big-text {
+    font-size: clamp(2rem, 11vw, 9rem);
+    font-variant-numeric: tabular-nums;
+    margin: 0 clamp(0.25rem, 1.5vw, 2rem);
+}
 
 .time-element	
 	{
@@ -117,10 +117,11 @@ h1
 		align-items: center;
 	}
 
-.time-element span 	
-	{
-		font-size: 1.5rem;
-	}
+.time-element span {
+    font-size: clamp(0.65rem, 2.8vw, 1.75rem);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
 
 body.display header { display: none; }
 body.display .big-text { font-size: clamp(4rem, 18vw, 14rem); }
