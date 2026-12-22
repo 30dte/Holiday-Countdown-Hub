@@ -3,7 +3,7 @@ const hoursObject = document.getElementById('hours');
 const minutesObject = document.getElementById('minutes');
 const secondsObject = document.getElementById('seconds');
 
-const newYears = "25 Dec 2024";
+const newYears = "25 Dec 2027";
 
 function countdown() {
 	const newYearsDate = new Date(newYears);

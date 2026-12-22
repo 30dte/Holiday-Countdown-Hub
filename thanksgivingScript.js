@@ -3,7 +3,7 @@ const hoursThanksgivingObject = document.getElementById('hoursThanksgiving');
 const minutesThanksgivingObject = document.getElementById('minutesThanksgiving');
 const secondsThanksgivingObject = document.getElementById('secondsThanksgiving');
 
-const thanksgivingDay = "28 Nov 2024";
+const thanksgivingDay = "28 Nov 2027";
 
 function thanksgivingCountdown() {
 	const newThanksgivingDate = new Date(thanksgivingDay);
