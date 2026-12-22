@@ -9,6 +9,7 @@ A themed countdown site that tracks the days, hours, minutes, and seconds until 
 
 ## Table of Contents
 - [Features](#features)
+- [Screenshots](#screenshots)
 - [Project Structure](#project-structure)
 - [Customizing](#customizing)
 - [Tech Stack](#tech-stack)
@@ -20,6 +21,12 @@ A themed countdown site that tracks the days, hours, minutes, and seconds until 
 - A separate themed page and background photo for each holiday
 - Updates every second in the browser with no server needed
 - A contact page
+
+## Screenshots
+
+| Halloween | Thanksgiving | Christmas |
+| :---: | :---: | :---: |
+| ![Halloween countdown with a purple and orange gradient](screenshots/halloween.png) | ![Thanksgiving countdown with an amber gradient](screenshots/thanksgiving.png) | ![Christmas countdown with a green and red gradient](screenshots/christmas.png) |
 
 ## Project Structure
 
