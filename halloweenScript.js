@@ -3,13 +3,19 @@ const hoursHalloweenObject = document.getElementById('hoursHalloween');
 const minutesHalloweenObject = document.getElementById('minutesHalloween');
 const secondsHalloweenObject = document.getElementById('secondsHalloween');
 
-const halloweenDay = "31 Oct 2024";
+function nextHalloween() {
+	const now = new Date()
+	let target = new Date(now.getFullYear(), 9, 31);
+	if (now > target) {
+		target = new Date(now.getFullYear() + 1, 9, 31);
+	}
+	return target;
+}
+
 
 function halloweenCountdown() {
-	const newHalloweenDate = new Date(halloweenDay);
-	const currentDate = new Date;
-	const totalHalloweenSeconds = (newHalloweenDate - currentDate) / 1000;
-	
+	const totalHalloweenSeconds = (nextHalloween() - new Date()) / 1000;
+
 	const daysHalloween = Math.floor(totalHalloweenSeconds / 3600 / 24);
 	
 	const hoursHalloween = Math.floor(totalHalloweenSeconds / 3600) % 24;

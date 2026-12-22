@@ -17,45 +17,68 @@ body
 		margin: 0;
 	}
 
-body.halloween 
-	{
-		background-image: url(https://images.unsplash.com/photo-1474591424615-7fe467c7fac9?q=80&w=1548&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
-		background-size: cover;
-		background-position: center center;
-		display: flex;
-		flex-direction: column;
-		align-items: center;
-		min-height: 100vh;
-		font-family: 'Barlow', sans-serif;
-		margin: 0;
-	}
+body.halloween {
+    background-color: #120a1f;
+    background-image:
+        radial-gradient(circle at 82% 18%, rgba(255, 236, 170, 0.35) 0, transparent 12%),
+        radial-gradient(ellipse at 50% 110%, rgba(255, 122, 24, 0.55), transparent 60%),
+        radial-gradient(ellipse at 50% -10%, rgba(110, 50, 160, 0.55), transparent 60%);
+    background-attachment: fixed;
+    color: #e8eef5;
+}
 
+.big-text {
+    font-size: clamp(3rem, 12vw, 9rem);
+    font-variant-numeric: tabular-nums;
+    margin: 0 clamp(0.5rem, 2vw, 2rem);
+}
+.time-element span {
+    font-size: clamp(1rem, 2vw, 1.75rem);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+.timer-block {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 1.5rem 2rem;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    backdrop-filter: blur(6px);
+}
 
-body.thanksgiving 
-	{
-		background-image: url(https://images.unsplash.com/photo-1509460691319-135d8cfa14f9?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
-		background-size: cover;
-		background-position: center center;
-		display: flex;
-		flex-direction: column;
-		align-items: center;
-		min-height: 100vh;
-		font-family: 'Barlow', sans-serif;
-		margin: 0;
-	}	
+body.halloween::after {
+    content: "🎃  🦇  🕸️";
+    position: fixed;
+    bottom: 1rem;
+    right: 1.5rem;
+    font-size: 2.5rem;
+    opacity: 0.18;
+    pointer-events: none;
+}
 
-body.christmas 
-	{
-		background-image: url(https://images.unsplash.com/photo-1638736276913-6758b82d38be?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1740&q=80);
-		background-size: cover;
-		background-position: center center;
-		display: flex;
-		flex-direction: column;
-		align-items: center;
-		min-height: 100vh;
-		font-family: 'Barlow', sans-serif;
-		margin: 0;
-	}
+body.thanksgiving {
+    background-color: #2a1608;
+    background-image:
+        radial-gradient(ellipse at 20% 0%, rgba(227, 163, 59, 0.5), transparent 55%),
+        radial-gradient(ellipse at 85% 100%, rgba(200, 99, 27, 0.55), transparent 55%);
+    background-attachment: fixed;
+    color: #f6ead9;
+}
+
+body.christmas {
+    background-color: #0c1f17;
+    background-image:
+        radial-gradient(circle, rgba(255, 255, 255, 0.8) 1px, transparent 1.6px),
+        radial-gradient(circle, rgba(255, 255, 255, 0.5) 1px, transparent 1.6px),
+        radial-gradient(ellipse at 15% 0%, rgba(176, 28, 46, 0.55), transparent 55%),
+        radial-gradient(ellipse at 85% 100%, rgba(31, 122, 76, 0.55), transparent 55%);
+    background-size: 90px 90px, 140px 140px, auto, auto;
+    background-position: 0 0, 45px 70px, 0 0, 0 0;
+    background-attachment: fixed;
+    color: #eef6f0;
+}
 
 
 body.contact 
@@ -79,10 +102,6 @@ h1
 	 	margin-top: 5rem;
 	}
 
-.timer-block	
-	{
-		display: flex;
-	}
 
 .big-text	
 	{
@@ -102,3 +121,6 @@ h1
 	{
 		font-size: 1.5rem;
 	}
+
+body.display header { display: none; }
+body.display .big-text { font-size: clamp(4rem, 18vw, 14rem); }

@@ -1,27 +1,32 @@
-const daysObject = document.getElementById('days');
-const hoursObject = document.getElementById('hours');
-const minutesObject = document.getElementById('minutes');
-const secondsObject = document.getElementById('seconds');
+const daysObject = document.getElementById('daysChristmas');
+const hoursObject = document.getElementById('hoursChristmas');
+const minutesObject = document.getElementById('minutesChristmas');
+const secondsObject = document.getElementById('secondsChristmas');
 
-const newYears = "25 Dec 2024";
+function nextChristmas() {
+	const now = new Date();
+	let target = new Date(now.getFullYear(), 11, 25);       // 11 = December
+	if (now > target) {
+		target = new Date(now.getFullYear() + 1, 11, 25);
+	}
+	return target;
+}
 
 function countdown() {
-	const newYearsDate = new Date(newYears);
-	const currentDate = new Date;
-	const totalSeconds = (newYearsDate - currentDate) / 1000;
+	const totalSeconds = (nextChristmas() - new Date()) / 1000;
 	
-	const days = Math.floor(totalSeconds / 3600 / 24);
+	const daysChristmas = Math.floor(totalSeconds / 3600 / 24);
 	
-	const hours = Math.floor(totalSeconds / 3600) % 24;
+	const hoursChristmas = Math.floor(totalSeconds / 3600) % 24;
 
-	const minutes = Math.floor(totalSeconds / 60) % 60;
+	const minutesChristmas = Math.floor(totalSeconds / 60) % 60;
 
-	const seconds = Math.floor(totalSeconds) % 60;
+	const secondsChristmas = Math.floor(totalSeconds) % 60;
 
-	daysObject.innerHTML = days;
-	hoursObject.innerHTML = hours;
-	minutesObject.innerHTML = minutes;
-	secondsObject.innerHTML = seconds;	
+	daysObject.innerHTML = daysChristmas;
+	hoursObject.innerHTML = hoursChristmas;
+	minutesObject.innerHTML = minutesChristmas;
+	secondsObject.innerHTML = secondsChristmas;	
 }
 
 countdown();

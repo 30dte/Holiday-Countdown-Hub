@@ -6,61 +6,68 @@
     <title>Holiday Countdown Hub - Thanksgiving</title>
     <link rel = "stylesheet" href = "design.css">
     <script src = "thanksgivingScript.js" defer></script>
+    <script src="display.js" defer></script>  
+
+    
     <style>
         /* Basic styling for a header */
         header {
-            background-color: #7D7979;
+            width: 100%;
+            background-color: #5f5c5c;
             color: white;
-            padding: 10px 20px;
+            padding: 14px 20px;
             text-align: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
         }
         nav a {
             color: white;
             margin: 0 15px;
             text-decoration: none;
+            padding-bottom: 4px;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.2s;
         }
-        nav a:hover {
-            text-decoration: underline;
+        nav a:hover,
+        nav a[aria-current="page"] {
+            border-bottom-color: white; 
         }
     </style>
 </head>
 
 <body class = "thanksgiving">
 <header> 
-    <nav>
+    <nav aria-label="Main">
         <a href = "index.html">Home</a>
         <a href = "halloween.html">Halloween</a>
+        <a href = "thanksgiving.html" aria-current="page">Thanksgiving</a>
         <a href = "christmas.html">Christmas</a>
-        <a href = "contactMe.html">Contact Me</a>
+        <a href = "contactMe.html">Contact</a>
     </nav>
 </header>
 
-<h1>Is It Thanksgiving Yet?</h1>
 
-<div class = "timer-block">
-    <div class = "time-element days-item">
-        <p class = "big-text" id = "daysThanksgiving">0</p>
-        <span>Days</span>
-</div>
-<div class = "timer-block">
-    <div class = "time-element hours-item">
-        <p class = "big-text" id = "hoursThanksgiving">0</p>
-        <span>Hours</span>
-</div>
-<div class = "timer-block">
-    <div class = "time-element minutes-item">
-        <p class = "big-text" id = "minutesThanksgiving">0</p>
-        <span>Minutes</span>
-</div>
-<div class = "timer-block">
-    <div class = "time-element seconds-item">
-        <p class = "big-text" id = "secondsThanksgiving">0</p>
-        <span>Seconds</span>
-</div>
+<main>
+    <h1>Is It Thanksgiving Yet?</h1>
 
-
-
+    <div class="timer-block">
+        <div class="time-element">
+            <p class="big-text" id="daysThanksgiving">0</p>
+            <span>Days</span>
+        </div>
+        <div class="time-element">
+            <p class="big-text" id="hoursThanksgiving">0</p>
+            <span>Hours</span>
+        </div>
+        <div class="time-element">
+            <p class="big-text" id="minutesThanksgiving">0</p>
+            <span>Minutes</span>
+        </div>
+        <div class="time-element">
+            <p class="big-text" id="secondsThanksgiving">0</p>
+            <span>Seconds</span>
+        </div>
+    </div>
+</main>
 
 </body>
-
 </html>

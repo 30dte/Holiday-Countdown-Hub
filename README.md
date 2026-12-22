@@ -59,5 +59,4 @@ To make a countdown for your own event:
 - [ ] Check text contrase against the background photos (accessibility)
 
 ## Credits
-- Background photos from [Unsplash](https://unsplash.com). [ADD PHOTOGRAPHER NAMES, check each photo's page]
 - Font: [Barlow](https://fonts.google.com/specimen/Barlow) via Google Fonts.

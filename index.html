@@ -2,41 +2,120 @@
 <html lang = "en">
 <head>
     <meta charset = "UTF-8">
-    <meta name = "viewport" content = "width = device - width, initial - scale = 1.0">
+    <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
     <title>Holiday Countdown Hub - Home</title>
     <link rel = "stylesheet" href = "design.css">
     <script src = "script.js" defer></script>
     <style>
-        /* Basic styling for a header */
-        header {
-            background-color: #7D7979;
-            color: white;
-            padding: 10px 20px;
-            text-align: center;
+        body.home {
+            background-color: #0b1220;
+            background-image: radial-gradient(circle at 50% 0%, rgba(59, 122, 177, 0.55), transparent 60%);
+            background-attachment: fixed;
+            color: #e8eef5;
         }
+        .hero {
+            text-align: center;
+            margin: 4rem 1rem 2rem;
+        }
+        .hero h1 {
+            margin: 0 0 0.75rem;
+            font-size: clamp(2.2rem, 6vw, 4rem);    /* scales with screen width */
+        }
+        header {
+            width: 100%;
+            background-color: #5f5c5c;
+            color:white;
+            padding: 14px 20px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+        }
+        .hero p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+            gap: 1.25rem;
+            width: min(60rem, calc(100% - 2rem));
+            margin-bottom: 3rem;
+        }
+        .card {
+            display: block;
+            padding: 2rem 1.5rem;
+            text-align: center;
+            color: white;
+            text-decoration: none; 
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 16px;
+            backdrop-filter: blur(6px);
+            transition: transform 0.15s, box-shadow 0.15s;
+        }
+        .card:hover {
+            transform: translate(-4px);
+            box-shadow: 0 10px 22px rgba(0, 0, 0, 0.3);
+        }
+        .card .icon { font-size: 3rem; }
+        .card h2 { margin: 0.5rem 0 0.25; }
+        .card p { margin: 0; opacity: 0.85; }
         nav a {
             color: white;
             margin: 0 15px;
             text-decoration: none;
+            padding-bottom: 4px;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.2s;
         }
-        nav a:hover {
-            text-decoration: underline;
+        nav a:hover,
+        nav a[aria-current="page"] {
+            border-bottom-color: white;
+        }
+        footer {
+            margin: 2rem 0;
+            color: white;
+            font-size: 0.9rem;
         }
     </style>
 </head>
 
 <body class = "home">
 <header> 
-    <nav>
-        <a href = "index.html">Home</a>
+    <nav aria-label="Main">
+        <a href="index.html"aria-current="page">Home</a>
         <a href = "halloween.html">Halloween</a>
         <a href = "thanksgiving.html">Thanksgiving</a>
         <a href = "christmas.html">Christmas</a>
-        <a href = "contactMe.html">Contact Me</a>
+        <a href = "contactMe.html">Contact</a>
     </nav>
 </header>
 
-<h2>Holiday Countdown Hub</h2>
+<main>
+    <section class="hero">
+        <h1>Holiday Countdown Hub</h1>
+        <p>Count down the days to your favorite holidays.</p>
+    </section>
+
+    <section class="cards" aria-label="Holidays">
+        <a class="card" href="halloween.html">
+            <span class="icon" aria-hidden="true">🎃</span>
+            <h2>Halloween</h2>
+            <p>See the countdown</p>
+        </a>
+        <a class="card" href="thanksgiving.html">
+            <span class="icon" aria-hidden="true">🦃</span>
+            <h2>Thanksgiving</h2>
+            <p>See the countdown</p>
+        </a>
+        <a class="card" href="christmas.html">
+            <span class="icon" aria-hidden="true">🎄</span>
+            <h2>Christmas</h2>
+            <p>See the countdown</p>
+        </a>
+    </section>
+</main>
+
+<footer><p>&copy; 2026 Holiday Countdown Hub</p></footer>
 
 </body>
 
