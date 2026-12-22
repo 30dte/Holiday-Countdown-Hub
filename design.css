@@ -28,14 +28,16 @@ body.halloween {
 }
 
 .big-text {
-    font-size: clamp(3rem, 12vw, 9rem);
+    font-size: clamp(2rem, 11vw, 9rem);
+    font-weight: bold;
+    line-height: 1;
     font-variant-numeric: tabular-nums;
-    margin: 0 clamp(0.5rem, 2vw, 2rem);
+    margin: 0 clamp(0.25rem, 1.5vw, 2rem);
 }
 .time-element span {
-    font-size: clamp(1rem, 2vw, 1.75rem);
+    font-size: clamp(0.65rem, 2.8vw, 1.75rem);
     text-transform: uppercase;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.05em;
 }
 
 .timer-block {
@@ -86,31 +88,20 @@ body.contact
 	}	
 
 
-h1
-	{
-		font-weight: normal; 
-		font-size: 4rem;
-	 	margin-top: 5rem;
-	}
-
-
-.big-text {
-    font-size: clamp(2rem, 11vw, 9rem);
-    font-variant-numeric: tabular-nums;
-    margin: 0 clamp(0.25rem, 1.5vw, 2rem);
+h1 {
+    font-weight: normal;
+    font-size: clamp(1.75rem, 8vw, 4rem);
+    margin: clamp(2rem, 8vw, 5rem) 1rem 1rem;
+    text-align: center;
 }
 
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 0; }
+header nav a { margin: 0 clamp(0.4rem, 2vw, 15px); font-size: clamp(0.8rem, 3.6vw, 1rem); }
 .time-element	
 	{
 		text-align: center;
 		align-items: center;
 	}
-
-.time-element span {
-    font-size: clamp(0.65rem, 2.8vw, 1.75rem);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-}
 
 body.display header { display: none; }
 body.display .big-text { font-size: clamp(4rem, 18vw, 14rem); }
