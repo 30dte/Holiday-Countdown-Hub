@@ -49,17 +49,6 @@ body.halloween {
     backdrop-filter: blur(6px);
 }
 
-
-body.halloween::after {
-    content: "🎃  🦇  🕸️";
-    position: fixed;
-    bottom: 1rem;
-    right: 1.5rem;
-    font-size: 2.5rem;
-    opacity: 0.18;
-    pointer-events: none;
-}
-
 body.thanksgiving {
     background-color: #2a1608;
     background-image:
